@@ -1,6 +1,6 @@
 Ethan Frizzell - P2596393 - Developer
 
-As a developer my main role will be to interpret content from the system analysts such as the requirements specification and implement them into code. It is my responsibility to setup the project in which we will form the basis of our assignment which includes the MVC structure. We will most likely be taking an incremental approach when developing this rpoject as it is the most effective when considering time efficiency and minimising errors within work.
+As a developer my main role will be to interpret content from the system analysts such as the requirements specification and implement them into code. It is my responsibility to setup the project in which we will form the basis of our assignment which includes the MVC structure. We will most likely be taking an incremental approach when developing this project as it is the most effective when considering time efficiency and minimising errors within work.
 
 Week 20 - This week, I have made some progress with the previous labs and successfully joined a team. Within this team, I have also managed to somewhat understand GitHub so that I can progress with the future work. Although I am still confused about some of the details on the assignment, I'm sure that our team will have a meeting to discuss our roles and the actual context of our work, so that we can work more efficiently and effectively. With some more communication, our team have decided that I should take the developer role for this assignment.
 
