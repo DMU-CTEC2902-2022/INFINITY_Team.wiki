@@ -10,7 +10,5 @@ course
 - should be able to click on a link that takes them to another page that
 displays details about each module (Module code, Module title, Module description and Module
 contents)
-- r to
-register on one of the available courses by inserting their details
-- to be able to place
-multiple adverts on each page
+- to be able to register on one of the available courses by inserting their details
+- to be able to place multiple adverts on each page
