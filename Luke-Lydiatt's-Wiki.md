@@ -3,4 +3,4 @@ During this week I read through the the most recent lab and tried the parts that
 
 Week 20 - During this week we as a group talked more about the different roles which each of us will be taken moving forward inside the project. With this my two team members are going to be the developers of the application and I will be the system analyst for the project so I will be tasked with doing the write ups for the work ahead of us. I have been working on the labs that have been given to us and have made sure to test to see if I can push and pull the different parts of a system. I need to keep checking the assignment to make sure I understand the task at hand. 
 
-Week 21 - 
+Week 21 - In this week I continued working on the labs that are avaliable for us to learn from for us to progress. During thiss time I have been able to understand how useful a tool like github would be when looking at the progam. I have looked through the type of work my role will have to complete and started to put some ideas in my head for how the end project might look once it is finished as long as everyone agrees with how they want to envision the completed website. 
