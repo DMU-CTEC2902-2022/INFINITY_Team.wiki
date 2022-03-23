@@ -1,3 +1,5 @@
 Ethan Frizzell - P2596393 - Developer
 
 Week 20 - This week, I have made some progress with the previous labs and successfully joined a team. Within this team, I have also managed to somewhat understand GitHub so that I can progress with the future work. Although I am still confused about some of the details on the assignment, I'm sure that our team will have a meeting to discuss our roles and the actual context of our work, so that we can work more efficiently and effectively. With some more communication, our team have decided that I should take the developer role for this assignment.
+
+Week 21 - This week, I have made more progress in understanding GitHub's role within our assignment. I have managed to gain a better understanding of the tool as I have now successfully made my own branch whioch allows me to manage the work I submit for this assignment. I have also learnt how to make pull requests so that my work can be merged into the main file. I have also worked through this week's lab which was related to MVC Controllers which are used to match up models.
