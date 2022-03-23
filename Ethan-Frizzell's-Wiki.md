@@ -1,1 +1,3 @@
+Ethan Frizzell - P2596393 - Developer
+
 Week 20 - This week, I have made some progress with the previous labs and successfully joined a team. Within this team, I have also managed to somewhat understand GitHub so that I can progress with the future work. Although I am still confused about some of the details on the assignment, I'm sure that our team will have a meeting to discuss our roles and the actual context of our work, so that we can work more efficiently and effectively. With some more communication, our team have decided that I should take the developer role for this assignment.
