@@ -28,7 +28,7 @@ This is a entity relationship diagram showing the relationships of the different
 
 ![image](https://user-images.githubusercontent.com/98086127/163566167-e149bfad-9d99-4d23-a889-ea97aa3753c7.png)
 
-
+In this UML Class Diagram you will hopefully be able to tell the diferent connections between each of the system and how they would connect to one another and where each part only sends a piece of data to and from a place. Hopefully this is clear on which ones are one to manys and so on. On this diagram you will be able to see that the there will be only one course that will have many different students is how this type of diagram would show. 
 
 ***
 
@@ -44,4 +44,4 @@ This is a entity relationship diagram showing the relationships of the different
 
 ***
 
-## Test Plan
+## Test Plans
