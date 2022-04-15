@@ -19,3 +19,29 @@ The student would only be able to make a account to sign up for the college to m
 ![image](https://user-images.githubusercontent.com/98086127/163564855-369e067b-05a7-45a8-8f15-7c72058fdb9c.png)
 
 This is a entity relationship diagram showing the relationships of the different parts of the system and how each of the system links to one another. This shows how each part should be connecting the information between each part. Each part has a unique identifier to keep them all linked together to easily send the data around the system without many or any mistakes between them. This should be all of the tables that are used inside the system to be able to link them between each other. 
+
+
+***
+
+
+## UML Class Diagram -
+
+![image](https://user-images.githubusercontent.com/98086127/163566167-e149bfad-9d99-4d23-a889-ea97aa3753c7.png)
+
+
+
+***
+
+
+## Navigation
+
+
+***
+
+
+## Design/Storyboard
+
+
+***
+
+## Test Plan
