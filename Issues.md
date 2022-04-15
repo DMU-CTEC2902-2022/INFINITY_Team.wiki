@@ -4,7 +4,7 @@
 ***
 
 
-**Issue #1**
+**Issue #1 - Solved**
 
 Error:
 
@@ -23,7 +23,7 @@ The issue was first found by Ethan when working on some of the code and during t
 ***
 
 
-**Issue #2**
+**Issue #2 - Solved**
 
 Error:
 
@@ -41,7 +41,7 @@ The issue was found by Ethan. This Error was also solved ethan he was able to so
 ***
 
 
-**Issue #3**
+**Issue #3 - Solved**
 
 Error:
 
@@ -55,3 +55,21 @@ Explanation:
 
 The error was found by Ethan. The error was later solved by Ethan by being able to find the incorrect references that exist on the different pages. This due to simple misspelling of a word that means that the different pages were not linked together. 
 
+
+
+***
+
+
+**Issue #4 - No Soultion**
+
+Error:
+
+![image](https://user-images.githubusercontent.com/98086127/163561067-5813919e-9a53-4c39-907b-5f811ed789f5.png)
+
+Solution:
+
+No soultion found.
+
+Explanation:
+
+The error was found by Ethan. It was closed by Kartik then reopened by Ethan.
