@@ -12,3 +12,5 @@ Week 23 - During this week I have tried to look at the labs availble to improve 
 Week 24 - 
 
 Week 25 - During this week we have a meeting about our indvidual work to show to make sure we have something to at least show some sort of progress on the work that is being made. This made me make sure we have a few rough versions of the written work that will be needed by the end of the project in week 30 to meet the overall deadline of the work. 
+
+Week 30 - Durring the previous weeks I have been working on the different diagrams that are needed to submit for the deadline this week. I hope thaat these documents it will explain what the system is looking for and the diagrams will explain how everything will be working. Also how the data is sent around the system. 
