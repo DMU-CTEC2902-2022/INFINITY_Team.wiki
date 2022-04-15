@@ -46,6 +46,12 @@ This shows a basic path of navigation that somebody can use to find and apply fo
 
 -[Storyboard](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/files/8496193/Storyboard.pptx)
 
+This document will show some of the first designs of what the system could look like. 
+
 ***
 
 ## Test Plans
+
+-[Test Plans.docx](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/files/8496445/Test.Plans.docx)
+
+This document shows some of the test plans that are used inside the system.
