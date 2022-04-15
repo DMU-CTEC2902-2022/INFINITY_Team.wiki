@@ -53,3 +53,12 @@ Developers should take ownership of resolving one or more issues (requirements o
 ## Issues:
 
 [Link to the Issues.](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/wiki/Issues)
+
+
+***
+
+## Students
+
+ - [Ethan Frizzell's Wiki - Developer](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/wiki/Ethan-Frizzell's-Wiki) 
+ - [Kartik Sally's Wiki - Developer](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/wiki/Kartik-Sally's_wiki)
+ - [Luke Lydiatt's Wiki - Systems Analyst / Coordinator role](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/wiki/Luke-Lydiatt's-Wiki)
