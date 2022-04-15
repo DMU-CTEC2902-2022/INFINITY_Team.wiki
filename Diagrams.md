@@ -37,7 +37,7 @@ In this UML Class Diagram you will hopefully be able to tell the diferent connec
 
 ![image](https://user-images.githubusercontent.com/98086127/163568681-180e5fcf-f4e4-408e-be05-498c4695accf.png)
 
-
+This shows a basic path of navigation that somebody can use to find and apply for the course that they may want to for the College.
 
 ***
 
