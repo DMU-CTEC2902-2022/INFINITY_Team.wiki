@@ -41,17 +41,17 @@ The issue was found by Ethan. This Error was also solved ethan he was able to so
 ***
 
 
-**Issue #2**
+**Issue #3**
 
 Error:
 
-An issue was found where "Multiple errors stating reference is wrong in CourseContext.cs"
+![image](https://user-images.githubusercontent.com/98086127/163560451-0343a1c3-4c07-46b5-81a7-f45a0c562062.png)
 
 Solution:
 
-![image](https://user-images.githubusercontent.com/98086127/163558774-cc4953a2-8cad-4678-bbbd-bafbafcf4421.png)
+Error fixed on all pages. Incorrect references at the top of every page. Probably due to a misspelling of the classes when inputted.
 
 Explanation:
 
-The issue was found by Ethan. This Error was also solved ethan he was able to solve this by changing an incorrect reference that was made in CoursesContext.cs and CourseController related to GameShop example i.e. "Console" instead of "Course"
+The error was found by Ethan. The error was later solved by Ethan by being able to find the incorrect references that exist on the different pages. This due to simple misspelling of a word that means that the different pages were not linked together. 
 
