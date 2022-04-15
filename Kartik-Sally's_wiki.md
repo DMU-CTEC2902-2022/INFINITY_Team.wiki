@@ -10,8 +10,15 @@ Week 21: This week I continued working on labs available for us for a better und
 
 Week 22: Reading week
 
-week23: Worked on the labs available for better understanding of setting up models for some reason I was stuck at a part where the visual studio was not letting to add controllers then tutor helped me advising deleting the empty controller and adding it again and explained the reason why the visual studio was causing the error and I think that will help in creating the college's project.
+week23: Worked on the labs available for a better understanding of setting up models for some reason I was stuck at a part where the visual studio was not letting to add controllers the tutor helped me advising deleting the empty controller and adding it again and explained the reason why the visual studio was causing the error and I think that will help in creating the college's project.
 
 Week 24: Worked lab learnt more about views, scaffolding about phone sale shop displaying phone name and details.
 
 Week 25: This week we had a team meeting and discussed how we will do the work and what will be the outcome, functionalities and etc. We made sure we start on the project so that we have something to show and to show everyone can push and merge branches. So Did a start on the project.
+
+Week 26: This week I learned how to design pages using bootstrap, and some amazing features of bootstrap through working in labs. Learnt about how to make grids and how to make them look more attractive.
+
+Week27: I worked on data mitigation this week during lab session. As earlier during. the individual presentation I began with work and was responsible for placing all the stuff in the project with appropriate code at each step. I made sure by testing everything after adding any code into it by debuting, looking at the result in the browser. I created  rough structures within the project for all the models, controllers, classes, cshtml pages we will need to complete the assignment so that we don't miss anything 
+
+Week 28: I started putting more efforts on the project by completing all the code and adding attributes in classes,models,cshtml pages for home page and all three courses pages. Though while working on them I mistakely added wrong attributes to the project. Then our other developer started working on the project and did a good job he helped me fixing some of the errors. And we continued to work on the project after that point. I started on building user registration objects controllers, classes and models.
+I made the HTML pages more attractive by adding advertisements at the footer of every page with images for them aswell. And also added navigation bar the header of pages. Also added a background image of the college to make it look more attractive. We are missing some comments in our code so I did wrote some comments for the code in the project.
