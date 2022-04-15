@@ -35,6 +35,9 @@ In this UML Class Diagram you will hopefully be able to tell the diferent connec
 
 ## Navigation
 
+![image](https://user-images.githubusercontent.com/98086127/163568681-180e5fcf-f4e4-408e-be05-498c4695accf.png)
+
+
 
 ***
 
