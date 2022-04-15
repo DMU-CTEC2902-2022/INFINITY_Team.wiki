@@ -29,3 +29,5 @@ Developer role -
 Developers should take ownership of resolving one or more issues (requirements or ideas which can be considered as tasks to be done) for the project, in order to make their contribution to the project clear. Developers should also help their fellow developers improve some of their code by pushing some modifications back into the repository; the developer can assign issues from incomplete tasks to fellow developers. Their code should interface elegantly with the parts of the system owned by other developers. Their classes should follow designs (created by Systems Analyst / Coordinators) and adhere to OO principles (e.g. encapsulation, inheritance, and perhaps polymorphism). Their code should be clean and easy to maintain, robust, handle errors properly, and be easy to deploy. Various tests should be carried out on all written methods or functions in the code.
 
 Diagrams:
+
+Issues:
