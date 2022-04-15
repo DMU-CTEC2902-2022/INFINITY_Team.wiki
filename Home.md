@@ -30,4 +30,8 @@ Developers should take ownership of resolving one or more issues (requirements o
 
 Diagrams:
 
+[Link to the Diagrams.](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/wiki/Diagrams)
+
 Issues:
+
+[Link to the Issues.](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/wiki/Issues)
