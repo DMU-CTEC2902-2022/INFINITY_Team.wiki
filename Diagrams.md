@@ -3,7 +3,7 @@
 ***
 
 
-## USE Case - 
+## USE Case 
 
 ![image](https://user-images.githubusercontent.com/98086127/163564799-d856c4cd-e3b4-40ce-9993-eae42e1b68ac.png)
 
@@ -14,7 +14,7 @@ The student would only be able to make a account to sign up for the college to m
 
 ***
 
-## ERD - 
+## ERD
 
 ![image](https://user-images.githubusercontent.com/98086127/163564855-369e067b-05a7-45a8-8f15-7c72058fdb9c.png)
 
@@ -24,7 +24,7 @@ This is a entity relationship diagram showing the relationships of the different
 ***
 
 
-## UML Class Diagram -
+## UML Class Diagram
 
 ![image](https://user-images.githubusercontent.com/98086127/163566167-e149bfad-9d99-4d23-a889-ea97aa3753c7.png)
 
@@ -52,6 +52,6 @@ This document will show some of the first designs of what the system could look 
 
 ## Test Plans
 
--[Test Plans.docx](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/files/8496445/Test.Plans.docx)
+-[Test Plans](https://github.com/DMU-CTEC2902-2022/INFINITY_Team/files/8496445/Test.Plans.docx)
 
 This document shows some of the test plans that are used inside the system.
