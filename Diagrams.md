@@ -1,1 +1,21 @@
-Pending
+**# Diagrams**
+
+***
+
+
+## USE Case - 
+
+![image](https://user-images.githubusercontent.com/98086127/163564799-d856c4cd-e3b4-40ce-9993-eae42e1b68ac.png)
+
+In this use case you will be able to see the different actors and what they are able to do on the system. The staff will tend to run the background of the site where they will be able to change all of the information on the different modules and courses that the college would be running. They would also be able to add there account to the system and also be able to update the details of there own account. If they are in the high end of the staff so management or admins at the college they would also be able to delete accounts from there. 
+
+The student would only be able to make a account to sign up for the college to make sure that they are able to add the course that they want to study for the next few years. This will also make the ability to filter courses from the system so they can easier to browse and learn what the college has to offer. 
+
+
+***
+
+## ERD - 
+
+![image](https://user-images.githubusercontent.com/98086127/163564855-369e067b-05a7-45a8-8f15-7c72058fdb9c.png)
+
+This is a entity relationship diagram showing the relationships of the different parts of the system and how each of the system links to one another. This shows how each part should be connecting the information between each part. Each part has a unique identifier to keep them all linked together to easily send the data around the system without many or any mistakes between them. This should be all of the tables that are used inside the system to be able to link them between each other. 
